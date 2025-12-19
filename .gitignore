@@ -1,0 +1,16 @@
+## .NET
+bin/
+obj/
+.vs/
+
+## ASP.NET Core
+appsettings.Development.json
+appsettings.Production.json
+
+## Logs
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
+
