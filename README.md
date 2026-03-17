@@ -4,7 +4,7 @@
 This is a RESTful Web API built using ASP.NET Core.
 The project handles user management with authentication and role-based access.
 
-##Features
+## Features
 
 User Registration & Login
 
@@ -12,7 +12,7 @@ JWT Authentication
 
 Role-Based Authorization (Admin/User)
 
-##CRUD Operations
+## CRUD Operations
 
 Validation & Exception Handling
 Tech Stack
