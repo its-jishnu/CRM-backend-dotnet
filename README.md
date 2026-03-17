@@ -1,10 +1,10 @@
-Project Name - .NET Core Web API
-Overview
+# Project Name - .NET Core Web API
+## Overview
 
 This is a RESTful Web API built using ASP.NET Core.
 The project handles user management with authentication and role-based access.
 
-Features
+##Features
 
 User Registration & Login
 
@@ -12,7 +12,7 @@ JWT Authentication
 
 Role-Based Authorization (Admin/User)
 
-CRUD Operations
+##CRUD Operations
 
 Validation & Exception Handling
 Tech Stack
@@ -26,3 +26,4 @@ SQL Server
 JWT Authentication
 
 Repository Pattern & Dependency Injection
+**
